@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Sone Rising School</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Sone Rising School</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>School Contact Details</h3>
+            <p><strong>School Name:</strong> Sone Rising School</p>
+            <p><strong>Email:</strong> sonerising.school@gmail.com</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Address:</strong> Sonepur, Bihar - 841101</p>
+        </div>
+
+        <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <form id="contactForm">
+                <input type="text" name="name" placeholder="Your Name" required><br>
+                <input type="email" name="email" placeholder="Your Email" required><br>
+                <input type="text" name="subject" placeholder="Subject" required><br>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea><br>
+                <button type="submit">Send Message</button>
+            </form>
+            <p id="thankYou" style="display:none; color:green; margin-top:10px;">✅ Thank you! Your message has been sent successfully.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Sone Rising School | All Rights Reserved</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("thankYou").style.display = "block";
+    this.reset();
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Sone Rising School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">Sone Rising School</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section login-section">
+    <h2>Student Registration</h2>
+    <form action="backend/add_student.php" method="POST" class="login-form">
+        <input type="text" name="name" placeholder="Full Name" required><br><br>
+        <input type="email" name="email" placeholder="Email" required><br><br>
+        <input type="password" name="password" placeholder="Password" required><br><br>
+        <input type="text" name="parent_name" placeholder="Parent Name" required><br><br>
+        <input type="text" name="phone" placeholder="Phone" required><br><br>
+        <select name="class" required>
+            <option value="">Select Class</option>
+            <option value="1">Class 1</option>
+            <option value="2">Class 2</option>
+            <option value="3">Class 3</option>
+            <option value="4">Class 4</option>
+            <option value="5">Class 5</option>
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+        </select><br><br>
+        <textarea name="address" placeholder="Address" required></textarea><br><br>
+        <button type="submit">Register</button>
+        <p>Already Registered? <a href="student_login.html">Login Here</a></p>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Sone Rising School | All Rights Reserved</p>
+</footer>
+</body>
+</html>

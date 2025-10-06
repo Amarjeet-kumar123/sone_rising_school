@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission - Sone Rising School</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admission.css">
+
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">Sone Rising School</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section" id="admission">
+    <h2>Admission Form</h2>
+    <form action="backend/add_student.php" method="POST">
+        <input type="text" name="name" placeholder="Student Name" required><br><br>
+        <input type="date" name="dob" placeholder="Date of Birth" required><br><br>
+        <input type="text" name="parent_name" placeholder="Parent Name" required><br><br>
+        <input type="text" name="phone" placeholder="Phone" required><br><br>
+        <input type="email" name="email" placeholder="Email" required><br><br>
+        <select name="class" required>
+            <option value="">Select Class</option>
+            <option value="1">Class 1</option>
+            <option value="2">Class 2</option>
+            <option value="3">Class 3</option>
+            <option value="4">Class 4</option>
+            <option value="5">Class 5</option>
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+        </select><br><br>
+        <input type="number" name="fee_paid" placeholder="Fee Paid" required><br><br>
+        <textarea name="address" placeholder="Address" required></textarea><br><br>
+        <button type="submit">Submit Admission</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Sone Rising School | All Rights Reserved</p>
+</footer>
+</body>
+</html>
